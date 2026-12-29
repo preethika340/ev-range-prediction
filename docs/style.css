@@ -1,0 +1,17 @@
+:root{color-scheme:light dark;--bg:#eef3f6;--ink:#14232e;--road:#2f3d47;--go:#087f6f;--warn:#a85d00;--stop:#c0303b}
+@media (prefers-color-scheme:dark){:root{--bg:#101b23;--ink:#e6eef2;--road:#394a57;--go:#35d0b5;--warn:#ffb14a;--stop:#ff7780}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:32px 20px}
+h1{font-size:2rem;line-height:1.15}
+output{font-size:5rem;font-weight:800;font-variant-numeric:tabular-nums;color:var(--go)}
+.road{position:relative;height:56px;margin:0 0 8px;border-radius:8px;background:var(--road)}
+.road::before{content:"";position:absolute;left:8px;right:8px;top:27px;border-top:2px dashed #fff8}
+#car,#flag{position:absolute;top:10px;font-size:26px;transition:left .3s}
+#car{transform:scaleX(-1)}
+#verdict{font-weight:700}
+.controls{display:grid;gap:18px;margin:32px 0}
+label b{float:right}
+input{display:block;width:100%;box-sizing:border-box;accent-color:var(--go)}
+input[type=number]{padding:8px;font:inherit}
+svg{width:100%;fill:currentColor;font-size:13px}
+footer{margin-top:24px;font-size:.85rem;opacity:.75}

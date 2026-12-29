@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EV Range Prediction</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>How far can your EV still go?</h1>
+  <section class="result" aria-live="polite">
+    <p><output id="km">0</output> km of predicted range</p>
+    <div class="road"><div id="car">🚗</div><div id="flag">🏁</div></div>
+    <p id="verdict"></p>
+  </section>
+  <section class="controls">
+    <label>Battery <b id="vb"></b><input id="battery" type="range" min="0" max="100" value="80"></label>
+    <label>Average speed <b id="vs"></b><input id="speed" type="range" min="15" max="100" value="40"></label>
+    <label>Temperature <b id="vt"></b><input id="temp" type="range" min="5" max="45" value="30"></label>
+    <label>Trip distance (km)<input id="trip" type="number" min="0" max="1000" value="100"></label>
+  </section>
+  <h2>Range at different speeds</h2>
+  <svg id="chart" viewBox="0 0 600 240" role="img" aria-label="Predicted range against speed"></svg>
+  <footer id="note"></footer>
+</main>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
